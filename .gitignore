@@ -1,0 +1,27 @@
+#cat > .gitignore << 'EOF'
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual envs
+.venv/
+venv/
+ENV/
+env/
+
+# IDE/editor
+.idea/
+*.iml
+.vscode/
+
+# Packaging / build
+dist/
+build/
+*.egg-info/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+EOF
